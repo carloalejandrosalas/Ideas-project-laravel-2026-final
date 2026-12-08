@@ -1,7 +1,7 @@
 {
     "agents": [
-        "claude_code",
-        "cursor"
+        "copilot",
+        "claude_code"
     ],
     "cloud": true,
     "guidelines": true,
